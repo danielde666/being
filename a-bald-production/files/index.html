@@ -17,8 +17,7 @@
 
     
     <style>
-        html, body, div, span, applet, object, iframe,
-        h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+        html, body, div, span, applet, object, iframe,h1, p, blockquote, pre,
         a, abbr, acronym, address, big, cite, code,
         del, dfn, em, img, ins, kbd, q, s, samp,
         small, strike, strong, sub, sup, tt, var,
@@ -40,6 +39,13 @@
             scroll-behavior: smooth;
         }
 
+        h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5 {
+    font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: #002451;
+}
+
         html,body{
             width:100%;
         }
@@ -48,9 +54,7 @@
         footer, header, hgroup, menu, nav, section {
             display: block;
         }
-        body {
-            line-height: 1;
-        }
+      
         ol, ul {
             list-style: none;
         }
@@ -66,10 +70,11 @@
             border-collapse: collapse;
             border-spacing: 0;
         }
-        /* demo styles */
         body {
             background: #f0f0f0;
             color: #000;
+            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+       
         }
         .page {
             background: transparent;
@@ -113,26 +118,10 @@
        
 
 
-        h1,.h1,
-        h2,.h2,
-        h3,.h3,
-        h4,.h4,
-        h5,.h5{
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif; 
-            font-weight: normal; 
-            font-style: normal;
-            text-transform: uppercase;
-            letter-spacing: -.02rem;
-        }
-
 
         .header h2,
         .logo span{
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            font-style: normal;
-            text-transform: uppercase;
-            letter-spacing: -.02rem;
-            color: #002451;
+         
             padding: 0;
             display: inline-block;
             position: relative;
@@ -146,6 +135,9 @@
             display: block;
             max-width: min(100%, 600px);
             border: 1px solid #002451;
+        }
+        .file .preview.icon {
+            max-width: min(100%, 200px);
         }
         .header {
         display: flex;
@@ -163,72 +155,21 @@
             top: 0px;
         }
 
-
-
-        h1,.h1,
-        h2,.h2,
-        h3,.h3,
-        h4,.h4,
-        h5,.h5 {
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            font-weight: 300;
-            font-style: normal;
-            color: #002451;
-     
-        }
-
-
-     
-
-        .medium{
-
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-        }
-        .medium-italic{
-
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            font-style: italic;
-        }
-
-        .regular{
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-        }
-        .regular-italic{
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            font-style: italic;
-        }
-
-
-
-        p{
-
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            font-style: normal;
-            letter-spacing: 0rem;
-            color: #002451;
-            padding: 10px 0px;
-            margin-bottom: 20px;
-        }
-
         a{
             color: #002451;
-            text-decoration: none;
+            margin-bottom: 5px;
+            display: block;
         }
+
         a:hover{
-            text-decoration: underline;
+            font-weight:bold;
         }
 
         strong, b{
 
-            font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            font-style: normal;
-            letter-spacing: 0rem;
-            color: #002451;
-            padding: 0;
-            line-height: 14px;
+            font-weight:500;
         }
-        
-        marquee *,
+
         footer *,footer{ 
             
             font-family: 'Helvetica Neue Light', 'HelveticaNeue-Light', 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -242,14 +183,6 @@
 
         footer{
             padding:10px 0px;
-        }
-        marquee{
-            border-top:1px solid  #002451;
-            border-bottom:1px solid  #002451;
-            margin:0 -20px;
-            padding:10px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
         }
 
         /* responsive */
@@ -275,30 +208,30 @@
 <div class="page">
     <div class="header">
 
-        <h2>ASSETS AND STYLE GUIDE</h2>
+        <h1>ASSETS AND STYLE GUIDE</h1>
         <div class="logo">
-            <img src="/a-bald-production/files/logo-transparent.png" alt="A Bald Bookshop" width="auto" height="40"/>
+            <img src="https://www.beingl.ink/a-bald-production/files/logo-transparent.png" alt="A Bald Bookshop" width="auto" height="40"/>
         </div>
     </div>
 
 
     <div class="demo">
-        <h3>Business Card</h3> 
+        <h2>Business Card</h2> 
         <div class="file">
-            <h4>PDF</h4> 
-            <p>Business Card - (vector logo) <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.pdf?v=1796240861" target="_blank">PDF&nbsp;&darr;</a>
-            </p> <p>Business Card - (raster logo) <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/a-bald-bookshop-business-card-FRONT-AND-BACK.pdf?v=1796166641" target="_blank">PDF&nbsp;&darr;</a>
+           
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.pdf?v=1796240861" target="_blank">Business Card - (vector logo) PDF&nbsp;&darr;</a>
+           <br><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/a-bald-bookshop-business-card-FRONT-AND-BACK.pdf?v=1796166641" target="_blank">Business Card - (raster logo) PDF&nbsp;&darr;</a>
             </p>
             <h4>Illustrator Files</h4> 
             <p>
-                Business Card - Front: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/Front-US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.ai?v=1796239223">AI&nbsp;&darr;</a>
-                <br>Business Card - Back: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/Back-US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.ai?v=1796239223">AI&nbsp;&darr;</a>
+                <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/Front-US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.ai?v=1796239223">Business Card - Front: Adobe Illustrator&nbsp;&darr;</a>
+                <br><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/Back-US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.ai?v=1796239223">Business Card - Back: Adobe Illustrator&nbsp;&darr;</a>
             </p>
         
             <h4>Photoshop Files</h4> 
             <p>
-                Business Card - Front: <a href="https://www.beingl.ink/a-bald-production/files/A%20bald%20production%20-%20FRONT%20-%20US%20Sized%20Business%20Cards-Square-Landscape-Artwork%20Guidelines.psd">PSD&nbsp;&darr;</a>
-                <br>Business Card - Back: <a href="https://www.beingl.ink/a-bald-production/files/A%20bald%20production%20-%20BACK%20-%20US%20Sized%20Business%20Cards-Square-Landscape-Artwork%20Guidelines.psd">AI&nbsp;&darr;</a>
+                <a href="https://www.beingl.ink/a-bald-production/files/A%20bald%20production%20-%20FRONT%20-%20US%20Sized%20Business%20Cards-Square-Landscape-Artwork%20Guidelines.psd">Business Card - Front: Adobe Photoshop&nbsp;&darr;</a>
+                <br><a href="https://www.beingl.ink/a-bald-production/files/A%20bald%20production%20-%20BACK%20-%20US%20Sized%20Business%20Cards-Square-Landscape-Artwork%20Guidelines.psd">Business Card - Back: Adobe Photoshop&nbsp;&darr;</a>
             </p>
         
 
@@ -310,65 +243,81 @@
         <h3>PDF Files</h3> 
        
         <div class="file">
-            <p>Stationery - Standard Letter: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-small-a-bald-production.pdf?v=1796164919" target="_blank">PDF</a></p>
-            <img class="preview" src="/a-bald-production/files/Screenshot-us-letter.png" alt="Stationery - Standard Letter" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-small-a-bald-production.pdf?v=1796164919" target="_blank">Stationery - Standard Letter: PDF&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-small-a-bald-production.pdf?v=1796164919" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/Screenshot-us-letter.png" alt="Stationery - Standard Letter" loading="lazy"/></a>
         </div>
         <div class="file">
-            <p>Stationery - Standard Letter - Bottom Aligned: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-bottomed-a-bald-production.pdf?v=1796164918" target="_blank">PDF</a></p>
-            <img class="preview" src="/a-bald-production/files/Screenshot-us-letter-bottom.png" alt="Stationery - Standard Letter - Bottom Aligned" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-bottomed-a-bald-production.pdf?v=1796164918" target="_blank">Stationery - Standard Letter - Bottom Aligned: PDF&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-bottomed-a-bald-production.pdf?v=1796164918" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/Screenshot-us-letter-bottom.png" alt="Stationery - Standard Letter - Bottom Aligned" loading="lazy"/></a>
         </div>
         <div class="file">
-            <p>Stationery - Standard Letter - Alternate Version: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-alternate-a-bald-production.pdf?v=1796164919" target="_blank">PDF</a></p>
-            <img class="preview" src="/a-bald-production/files/Screenshot-us-letter-inline.png" alt="Stationery - Standard Letter - Alternate Version" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-alternate-a-bald-production.pdf?v=1796164919" target="_blank">Stationery - Standard Letter - Alternate Version: PDF&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-alternate-a-bald-production.pdf?v=1796164919" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/Screenshot-us-letter-inline.png" alt="Stationery - Standard Letter - Alternate Version" loading="lazy"/></a>
         </div>
         <div class="file">
-            <p>Stationery - Card Stock - Half Letter - Standard Logo: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-small-a-bald-production.pdf?v=1796164919" target="_blank">PDF</a></p>
-            <img class="preview" src="/a-bald-production/files/Screenshot-card-stock.png" alt="Stationery - Card Stock - Half Letter - Standard Logo" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-small-a-bald-production.pdf?v=1796164919" target="_blank">Stationery - Card Stock - Half Letter - Standard Logo: PDF&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-small-a-bald-production.pdf?v=1796164919" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/Screenshot-card-stock.png" alt="Stationery - Card Stock - Half Letter - Standard Logo" loading="lazy"/></a>
         </div>
         <div class="file">
-            <p>Stationery - Card Stock - Half Letter - Inline Logo: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-inline-a-bald-production.pdf?v=1796164919" target="_blank">PDF</a></p>
-            <img class="preview" src="/a-bald-production/files/Screenshot-card-stock-inline.png" alt="Stationery - Card Stock - Half Letter - Inline Logo" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-inline-a-bald-production.pdf?v=1796164919" target="_blank">Stationery - Card Stock - Half Letter - Inline Logo: PDF&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-inline-a-bald-production.pdf?v=1796164919" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/Screenshot-card-stock-inline.png" alt="Stationery - Card Stock - Half Letter - Inline Logo" loading="lazy"/></a>
         </div>
        
 
         <h3>InDesign Files</h3>
         <p>
-            Stationery - Standard Letter: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-a-bald-production.indd?v=1796164920">INDD&nbsp;&darr;</a>
-            <br>Stationery - Standard Letter - Bottom Aligned: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-bottomed-a-bald-production.indd?v=1796164920">INDD&nbsp;&darr;</a>
-            <br>Stationery - Standard Letter - Alternate Version: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-alternate-a-bald-production.indd?v=1796164920">INDD&nbsp;&darr;</a>
-            <br>Stationery - Card Stock - Half Letter - Standard Logo: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-small-a-bald-production.indd?v=1796164920">INDD&nbsp;&darr;</a>
-            <br>Stationery - Card Stock - Half Letter - Inline Logo: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-inline-a-bald-production.indd?v=1796164920">INDD&nbsp;&darr;</a>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-a-bald-production.indd?v=1796164920">Stationery - Standard Letter: Adobe InDesign&nbsp;&darr;</a>
+            <br><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-bottomed-a-bald-production.indd?v=1796164920">Stationery - Standard Letter - Bottom Aligned: Adobe InDesign&nbsp;&darr;</a>
+            <br><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/letter-alternate-a-bald-production.indd?v=1796164920">Stationery - Standard Letter - Alternate Version: Adobe InDesign&nbsp;&darr;</a>
+            <br><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-small-a-bald-production.indd?v=1796164920">Stationery - Card Stock - Half Letter - Standard Logo: Adobe InDesign&nbsp;&darr;</a>
+            <br><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/stock-inline-a-bald-production.indd?v=1796164920">Stationery - Card Stock - Half Letter - Inline Logo: Adobe InDesign&nbsp;&darr;</a>
         </p>
 
         <h3>Business Cards - Illustrator Files</h3>
         <p>
-            Business Card - Front: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/Front-US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.ai?v=1796239223">AI&nbsp;&darr;</a>
-            <br>Business Card - Back: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/Back-US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.ai?v=1796239223">AI&nbsp;&darr;</a>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/Front-US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.ai?v=1796239223">Business Card - Front: Adobe Illustrator&nbsp;&darr;</a>
+            <br><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/Back-US_Sized_Business_Cards-Square-Landscape-Artwork_Guidelines.ai?v=1796239223">Business Card - Back: Adobe Illustrator&nbsp;&darr;</a>
         </p>
 
 
         <h3>Social Media - JPEG</h3>
         <div class="file">
-            <p>Instagram Icon - Standard: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-a-bald-bookshop.jpg?v=1796164918" target="_blank">JPEG</a></p>
-            <img class="preview" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-a-bald-bookshop.jpg?v=1796164918" alt="Instagram Icon - Standard" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-a-bald-bookshop.jpg?v=1796164918" target="_blank">Instagram Icon - Standard: JPEG&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-a-bald-bookshop.jpg?v=1796164918" target="_blank"><img class="preview icon" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-a-bald-bookshop.jpg?v=1796164918" alt="Instagram Icon - Standard" loading="lazy"/></a>
         </div>
         <div class="file">
-            <p>Instagram Icon - Centered: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-centered-a-bald-bookshop.jpg?v=1796164918" target="_blank">JPEG</a></p>
-            <img class="preview" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-centered-a-bald-bookshop.jpg?v=1796164918" alt="Instagram Icon - Centered" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-centered-a-bald-bookshop.jpg?v=1796164918" target="_blank">Instagram Icon - Centered: JPEG&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-centered-a-bald-bookshop.jpg?v=1796164918" target="_blank"><img class="preview icon" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-centered-a-bald-bookshop.jpg?v=1796164918" alt="Instagram Icon - Centered" loading="lazy"/></a>
         </div>
         <div class="file">
-            <p>Instagram Icon - Alternate: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-alternate-a-bald-bookshop.jpg?v=1796164918" target="_blank">JPEG</a></p>
-            <img class="preview" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-alternate-a-bald-bookshop.jpg?v=1796164918" alt="Instagram Icon - Alternate" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-alternate-a-bald-bookshop.jpg?v=1796164918" target="_blank">Instagram Icon - Alternate: JPEG&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-alternate-a-bald-bookshop.jpg?v=1796164918" target="_blank"><img class="preview icon" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/ig-icon-alternate-a-bald-bookshop.jpg?v=1796164918" alt="Instagram Icon - Alternate" loading="lazy"/></a>
         </div>
         <div class="file">
-            <p>Facebook - Banner - Inline Logo: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/facebook-banner-a-bald-bookshop.jpg?v=1796164918" target="_blank">JPEG</a></p>
-            <img class="preview" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/facebook-banner-a-bald-bookshop.jpg?v=1796164918" alt="Facebook - Banner - Inline Logo" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/facebook-banner-a-bald-bookshop.jpg?v=1796164918" target="_blank">Facebook - Banner - Inline Logo: JPEG&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/facebook-banner-a-bald-bookshop.jpg?v=1796164918" target="_blank"><img class="preview" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/facebook-banner-a-bald-bookshop.jpg?v=1796164918" alt="Facebook - Banner - Inline Logo" loading="lazy"/></a>
         </div>
 
         <h3>Misc</h3>
         <div class="file">
-            <p>Inline Logo: <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/inline-on-white-a-bald-bookshop.jpg?v=1796164918" target="_blank">JPEG</a></p>
-            <img class="preview" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/inline-on-white-a-bald-bookshop.jpg?v=1796164918" alt="Inline Logo" loading="lazy"/>
+            <p><a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/inline-on-white-a-bald-bookshop.jpg?v=1796164918" target="_blank">Inline Logo: JPEG&nbsp;&darr;</a></p>
+            <a href="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/inline-on-white-a-bald-bookshop.jpg?v=1796164918" target="_blank"><img class="preview" src="https://cdn.shopify.com/s/files/1/0755/0605/7239/files/inline-on-white-a-bald-bookshop.jpg?v=1796164918" alt="Inline Logo" loading="lazy"/></a>
+        </div>
+        <div class="file">
+            <p><a href="https://www.beingl.ink/a-bald-production/files/logo-inline.png" target="_blank">Inline Logo: PNG&nbsp;&darr;</a></p>
+            <a href="https://www.beingl.ink/a-bald-production/files/logo-inline.png" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/logo-inline.png" alt="Inline Logo - PNG" loading="lazy"/></a>
+        </div>
+        <div class="file">
+            <p><a href="https://www.beingl.ink/a-bald-production/files/logo-square.jpg" target="_blank">Square Logo: JPEG&nbsp;&darr;</a></p>
+            <a href="https://www.beingl.ink/a-bald-production/files/logo-square.jpg" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/logo-square.jpg" alt="Square Logo - JPEG" loading="lazy"/></a>
+        </div>
+        <div class="file">
+            <p><a href="https://www.beingl.ink/a-bald-production/files/logo-square.png" target="_blank">Square Logo: PNG&nbsp;&darr;</a></p>
+            <a href="https://www.beingl.ink/a-bald-production/files/logo-square.png" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/logo-square.png" alt="Square Logo - PNG" loading="lazy"/></a>
+        </div>
+        <div class="file">
+            <p><a href="https://www.beingl.ink/a-bald-production/files/logo-transparent.png" target="_blank">Transparent Logo: PNG&nbsp;&darr;</a></p>
+            <a href="https://www.beingl.ink/a-bald-production/files/logo-transparent.png" target="_blank"><img class="preview" src="https://www.beingl.ink/a-bald-production/files/logo-transparent.png" alt="Transparent Logo - PNG" loading="lazy"/></a>
         </div>
     </div>
 
